@@ -18,7 +18,7 @@ export const editAnggotaDewan = async (nama, tmptLahir, riwayatPendidikan, riway
             peranDewan: jabatanDewan,
             peranKomisi: jabatanDewan,
             jabatanFraksi: jabatanFraksi,
-            partaiId: parseInt(partaiID) ,
+            partaiId: parseInt(partaiID) || null,
         }
 
         const anggotaDewan = await prisma.anggotaDewan.findFirst({

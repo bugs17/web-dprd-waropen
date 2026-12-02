@@ -192,7 +192,6 @@ const FormEditAnggotaDewan = ({idDewan}) => {
         if (
             !nama ||
             !tmptLahir ||
-            !partaiID ||
             !jabatanAnggota ||
             !jabatanFraksi
         ) {
@@ -373,7 +372,6 @@ const FormEditAnggotaDewan = ({idDewan}) => {
             {/* partai & jabatan */}
             <div className="w-full flex flex-col gap-5">
                 <div className="flex flex-col gap-3 w-full">
-                    <Label>Partai <span className="text-red-500"> *</span></Label>
                     <PartaiDropdown value={partaiList.find((p) => p.id === partaiID) || null} disabled={isPending} options={partaiList} onSelect={handleSelectPartai} placeholder={"Pilih partai"} />
                 </div>
                 <div className="flex flex-col gap-3 w-full">
