@@ -198,7 +198,7 @@ const LaunchingCountdown = () => {
                   Acara Peluncuran
                 </span>
                 <h1 className="max-w-3xl font-[family-name:var(--font-lora)] text-4xl italic leading-tight lg:text-6xl">
-                  Suara Rakyat, Tugas Kami
+                  Website DPRK Waropen
                 </h1>
                 <p className="mt-4 max-w-xl text-sm leading-relaxed text-app-muted lg:text-base">
                   Layar ini menunggu sinyal dari perangkat pengendali.
