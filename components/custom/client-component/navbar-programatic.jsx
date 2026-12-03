@@ -7,7 +7,9 @@ const NavbarDinamic = () => {
 
     const isDashboard = pathname.startsWith("/dashboard");
     const isLogin = pathname.startsWith("/login");
-    const hideFooter = isDashboard || isLogin;
+    const isLaunching = pathname.startsWith("/launching");
+    const isEnter = pathname.startsWith("/enter");
+    const hideFooter = isDashboard || isLogin || isLaunching || isEnter;
 
     return <>{!hideFooter && <Navbar />}</>;
   
