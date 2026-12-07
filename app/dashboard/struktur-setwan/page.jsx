@@ -14,7 +14,11 @@ const StrukturSetwanPage = async () => {
     let data;
 
     try {
-        data = await prisma.setwan.findFirst()
+        data = await prisma.setwan.findFirst({
+            orderBy: {
+                createdAt: 'asc'
+            }
+        })
     } catch (error) {
     }
 
